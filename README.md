@@ -1,6 +1,6 @@
 # Carbon registry data skill for Claude Code
 
-A Claude Code plugin with one skill that answers questions like *"How many credits did Verra issue for 2023 vintages?"* or *"Which registry has the most cookstove projects?"* from small, bundled, CC BY 4.0 tables, and cites its source every time.
+A Claude Code plugin with two skills. `carbon-registry-data` answers questions like *"How many credits did Verra issue for 2023 vintages?"* or *"Which registry has the most cookstove projects?"* from small, bundled, CC BY 4.0 tables, and cites its source every time.
 
 ## Install
 
@@ -12,6 +12,8 @@ In Claude Code:
 ```
 
 Or copy `plugins/carbon-registry-data/skills/carbon-registry-data/` into `~/.claude/skills/` (or your project's `.claude/skills/`).
+
+`check-carbon-credit` decodes a pasted Verra, Gold Standard, ACR or CAR serial number or project ID (registry, project, vintage, country, block size) and points to the registry record and the free [project lookup](https://offsetmap.com/tools/carbon-credit-project-lookup?src=skill). Text only: it never claims a credit exists or is retired.
 
 ## What it knows
 
