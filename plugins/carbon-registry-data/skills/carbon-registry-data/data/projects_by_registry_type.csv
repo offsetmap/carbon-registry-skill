@@ -1,0 +1,173 @@
+registry,project_type,projects
+ACR,Advanced Refrigerants,62
+ACR,Afforestation/Reforestation,10
+ACR,Avoided Forest Conversion,9
+ACR,Avoided Grassland Conversion,1
+ACR,Carbon Capture & Enhanced Oil Recovery,5
+ACR,Carbon Capture in Geologic Storage,2
+ACR,Energy Efficiency,1
+ACR,Fleet Efficiency,3
+ACR,Fuel Switching,2
+ACR,HFC Refrigerant Reclamation,77
+ACR,HFC Replacement in Foam Production,82
+ACR,Hydropower,1
+ACR,Improved Forest Management,337
+ACR,Landfill Methane,23
+ACR,Manure Methane Digester,21
+ACR,Methane Recovery in Wastewater,1
+ACR,Mine Methane Capture,95
+ACR,N2O Destruction in Adipic Acid Production,1
+ACR,Nitrogen Management,2
+ACR,Oil Recycling,2
+ACR,Ozone Depleting Substances Recovery & Destruction,204
+ACR,Plugging Oil & Gas Wells,23
+ACR,Pneumatic Retrofit,2
+ACR,Rice Emission Reductions,2
+ACR,SF6 Replacement,2
+ACR,Solar - Distributed,2
+ACR,Solid Waste Separation,1
+ACR,Truck Stop Electrification,33
+ACR,Wetland Restoration,4
+ACR,Wind,2
+ART,Jurisdictional REDD+,30
+CAR,Afforestation/Reforestation,22
+CAR,Avoided Forest Conversion,9
+CAR,Avoided Grassland Conversion,46
+CAR,Biochar,9
+CAR,Composting,8
+CAR,Improved Forest Management,660
+CAR,Landfill Methane,130
+CAR,Lower Carbon Cement & Concrete,7
+CAR,Manure Methane Digester,184
+CAR,Methane Recovery in Wastewater,3
+CAR,Mine Methane Capture,45
+CAR,N2O Destruction in Adipic Acid Production,5
+CAR,N2O Destruction in Nitric Acid Production,11
+CAR,Nitrogen Management,3
+CAR,Ozone Depleting Substances Recovery & Destruction,147
+CAR,Sustainable Agriculture,5
+CAR,Wetland Restoration,5
+GOLD,Afforestation/Reforestation,169
+GOLD,BECCS,2
+GOLD,Bicycles,3
+GOLD,Biochar,1
+GOLD,Biodigesters,243
+GOLD,Biomass,75
+GOLD,Brick Manufacturing Emission Reductions,6
+GOLD,Bundled Energy Efficiency,167
+GOLD,Carbon Mineralization,1
+GOLD,Carbon-Absorbing Concrete,17
+GOLD,Clean Water,418
+GOLD,Community Boreholes,389
+GOLD,Composting,17
+GOLD,Cookstoves,1336
+GOLD,Electric Vehicles & Charging,12
+GOLD,Energy Efficiency,11
+GOLD,Energy Storage,1
+GOLD,Feed Additives,2
+GOLD,Fuel Switching,3
+GOLD,Geothermal,24
+GOLD,Hydropower,168
+GOLD,Improved Irrigation Management,12
+GOLD,Improved irrigation management,1
+GOLD,Landfill Methane,69
+GOLD,Lighting,8
+GOLD,Lower Carbon Cement & Concrete,1
+GOLD,Manure Methane Digester,65
+GOLD,Mass Transit,3
+GOLD,Methane Recovery in Wastewater,48
+GOLD,RE Bundled,9
+GOLD,Rice Emission Reductions,109
+GOLD,Shipping,20
+GOLD,Solar - Centralized,220
+GOLD,Solar - Distributed,68
+GOLD,Solar - centralized,3
+GOLD,Solar Lighting,39
+GOLD,Solar Water Heaters,14
+GOLD,Sustainable Agriculture,24
+GOLD,Waste Diversion,11
+GOLD,Waste Gas Recovery,2
+GOLD,Waste Heat Recovery,13
+GOLD,Waste Recycling,19
+GOLD,Weatherization,1
+GOLD,Wetland Restoration,13
+GOLD,Wind,404
+ISO,Afforestation/Reforestation,7
+ISO,BECCS,2
+ISO,Biochar,43
+ISO,Biomass Carbon Removal & Storage,7
+ISO,Direct Air Capture,2
+ISO,Enhanced Rock Weathering,13
+ISO,Ocean Alkalinity Enhancement,1
+ISO,Rice Emission Reductions,1
+ISO,River Alkalinity Enhancement,2
+ISO,Wastewater Alkalinity Enhancement,3
+VCS,Afforestation/Reforestation,644
+VCS,Aluminum Smelters Emission Reductions,2
+VCS,Avoided Grassland Conversion,2
+VCS,BECCS,1
+VCS,Bicycles,6
+VCS,Biochar,15
+VCS,Biodigesters,21
+VCS,Biomass,253
+VCS,Brick Manufacturing Emission Reductions,16
+VCS,Bundled Compost Production and Soil Application,2
+VCS,Bundled Energy Efficiency,12
+VCS,Carbon Capture & Enhanced Oil Recovery,1
+VCS,Carbon Capture in Concrete,11
+VCS,Carbon Capture in Geologic Storage,1
+VCS,Carbon Capture in Plastic,2
+VCS,Carbon-Absorbing Concrete,2
+VCS,Clean Water,26
+VCS,Composting,55
+VCS,Cookstoves,426
+VCS,Direct Air Capture,1
+VCS,Electric Vehicles & Charging,85
+VCS,Energy Efficiency,25
+VCS,Feed Additives,35
+VCS,Fleet Efficiency,6
+VCS,Fuel Switching,17
+VCS,Fuel Transport,3
+VCS,Geothermal,15
+VCS,Grid Expansion & Mini-Grids,1
+VCS,HFC23 Destruction,2
+VCS,Hydropower,373
+VCS,Improved Forest Management,180
+VCS,Improved Irrigation Management,7
+VCS,Landfill Methane,237
+VCS,Leak Detection & Repair in Gas Systems,14
+VCS,Lighting,51
+VCS,Lower Carbon Cement & Concrete,3
+VCS,Manure Methane Digester,251
+VCS,Mass Transit,9
+VCS,Methane Recovery in Wastewater,82
+VCS,Mine Methane Capture,105
+VCS,N2O Destruction in Nitric Acid Production,10
+VCS,Natural Gas Electricity Generation,26
+VCS,Nitrogen Management,1
+VCS,Ozone Depleting Substances Recovery & Destruction,8
+VCS,Propylene Oxide Production,1
+VCS,RE Bundled,38
+VCS,REDD+,388
+VCS,Refrigerant Leak Detection,2
+VCS,Rice Emission Reductions,310
+VCS,Road Construction Emission Reductions,5
+VCS,SF6 Replacement,2
+VCS,Shipping,1
+VCS,Solar - Centralized,190
+VCS,Solar - Distributed,50
+VCS,Solar Lighting,9
+VCS,Solar Water Heaters,3
+VCS,Solid Waste Separation,21
+VCS,Sustainable Agriculture,273
+VCS,Sustainable Grassland Management,95
+VCS,University Campus Emission Reductions,11
+VCS,Waste Diversion,29
+VCS,Waste Gas Recovery,16
+VCS,Waste Heat Recovery,40
+VCS,Waste Incineration,32
+VCS,Waste Recycling,41
+VCS,Waste Reduction,3
+VCS,Weatherization,11
+VCS,Wetland Restoration,104
+VCS,Wind,632

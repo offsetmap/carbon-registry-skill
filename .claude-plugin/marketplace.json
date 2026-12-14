@@ -1,0 +1,17 @@
+{
+  "name": "offsetmap",
+  "owner": {
+    "name": "OffsetMap",
+    "url": "https://offsetmap.com"
+  },
+  "plugins": [
+    {
+      "name": "carbon-registry-data",
+      "source": "./plugins/carbon-registry-data",
+      "description": "Answer questions about voluntary carbon credit issuances, retirements and project counts by registry, from CC BY 4.0 aggregate tables derived from the Berkeley Voluntary Registry Offsets Database."
+    }
+  ],
+  "metadata": {
+    "description": "OffsetMap skills for carbon credit registry data."
+  }
+}

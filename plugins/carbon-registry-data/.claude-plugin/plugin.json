@@ -1,0 +1,8 @@
+{
+  "name": "carbon-registry-data",
+  "version": "1.0.0",
+  "description": "Carbon credit registry data skill: issuances, retirements and project counts by registry (Verra VCS, Gold Standard, ACR, CAR, ART and more), with sources.",
+  "author": { "name": "OffsetMap", "url": "https://offsetmap.com" },
+  "homepage": "https://github.com/offsetmap/carbon-registry-skill",
+  "license": "MIT"
+}
